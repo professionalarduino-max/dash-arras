@@ -255,7 +255,7 @@ function loadGameServer(host, gamemode, region, location, webProperties, propert
 
 // Server Loaded Callback
 let loadedServers = 0;
-const webPort = Number(Config.host.split(":")[1]);
+const webPort = Number(process.env.PORT || Config.host.split(":")[1]);
 global.onServerLoaded = () => {
     loadedServers++;
     // Once all servers are loaded, log the status and routing table
