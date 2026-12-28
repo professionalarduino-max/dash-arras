@@ -83,6 +83,7 @@ function serveStatic(req, res, pathname) {
         fs.createReadStream(fileToGet).pipe(res);
         return;
     }
+    if (pathname === "/") pathname = "/index.html";
     let fileToGet = path.join(publicRoot, pathname);
     let httpCode = 200;
     if (!fileToGet.startsWith(publicRoot) || !fs.existsSync(fileToGet) || !fs.lstatSync(fileToGet).isFile()) {

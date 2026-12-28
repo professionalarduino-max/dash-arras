@@ -1,38 +1,14 @@
 [
   {
     "id": "dash-eu-1",
-    "ip": "localhost:8080",
+    "ip": "dash-arras.onrender.com",
     "players": 0,
     "maxPlayers": 80,
     "featured": true,
     "hidden": false,
     "private": false,
     "region": "Europe",
-    "location": "Dash Arras · EU",
+    "location": "Dash Arras · Render",
     "gameMode": "FFA"
-  },
-  {
-    "id": "dash-eu-2",
-    "ip": "localhost:8080",
-    "players": 0,
-    "maxPlayers": 80,
-    "featured": false,
-    "hidden": false,
-    "private": false,
-    "region": "Europe",
-    "location": "Dash Arras · 2TDM",
-    "gameMode": "2TDM"
-  },
-  {
-    "id": "dash-sb-1",
-    "ip": "localhost:8080",
-    "players": 0,
-    "maxPlayers": 80,
-    "featured": false,
-    "hidden": false,
-    "private": false,
-    "region": "Local",
-    "location": "Dash Arras · Sandbox",
-    "gameMode": "Sandbox"
   }
 ]
