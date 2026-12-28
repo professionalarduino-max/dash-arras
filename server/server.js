@@ -138,6 +138,40 @@ server = http.createServer((req, res) => {
 
     // Handle specific API endpoints based on the request URL
     switch (pathname) {
+        case "/getServers.json": {
+            const host = req.headers.host || Config.host;
+            const list = (global.servers || [])
+                .filter((s) => s.gameManager)
+                .map((s) => ({
+                    id: s.id || "la",
+                    ip: host,
+                    players: s.players || 0,
+                    maxPlayers: s.maxPlayers || 80,
+                    featured: !!s.featured,
+                    hidden: !!s.hidden,
+                    private: !!s.private,
+                    region: s.region || "Local",
+                    location: s.location || "Dash Arras",
+                    gameMode: s.gameMode || "FFA"
+                }));
+            if (list.length === 0) {
+                list.push({
+                    id: "la",
+                    ip: host,
+                    players: 0,
+                    maxPlayers: 80,
+                    featured: true,
+                    hidden: false,
+                    private: false,
+                    region: "Local",
+                    location: "Dash Arras",
+                    gameMode: "FFA"
+                });
+            }
+            res.writeHead(200, { "Content-Type": "application/json" });
+            res.end(JSON.stringify(list));
+        } break;
+
         case "/portalPermission": {
             let sserver = [];
             if (Config.allow_server_travel && global.launchedOnMainServer) {
