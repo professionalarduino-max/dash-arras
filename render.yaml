@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: dash-arras
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm install --omit=dev
+    startCommand: node server/server.js
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DEVELOPER_AUTH_TOKEN
+        value: ABDev2013
+      - key: SUPABASE_URL
+        value: https://cbqjzhfqfewslpjxgcif.supabase.co
+      - key: SUPABASE_PROJECT_REF
+        value: cbqjzhfqfewslpjxgcif
