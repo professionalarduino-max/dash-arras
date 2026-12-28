@@ -1,0 +1,14 @@
+[
+  {
+    "id": "dash-eu-1",
+    "ip": "dash-arras.onrender.com",
+    "players": 0,
+    "maxPlayers": 80,
+    "featured": true,
+    "hidden": false,
+    "private": false,
+    "region": "Europe",
+    "location": "Dash Arras · Render",
+    "gameMode": "FFA"
+  }
+]
