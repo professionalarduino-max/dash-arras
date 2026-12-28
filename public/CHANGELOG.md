@@ -1,29 +1,9 @@
-# Announcement [2027-01-01]
-- Change 1
-- Change 2
-- Change 3 - <b><font color="#ff0000">Special Change</font></b>
+# Announcement [2026-12-28]
+- Welcome to <b><font color="#3ecf8e">Dash Arras</font></b>!
+- Fast WebSocket engine with low-latency compression (level 1) and entity sleep.
+- Connected to <b><font color="#3ecf8e">Supabase</font></b> database schema (players, leaderboards, server stats, dev logs).
 
-# Balance [2027-01-01]
-- Change 1
-- Change 2
-- Change 3 - <b><font color="#11e9a1">Special Change</font></b>
-
-# Balance Update [2027-01-01]
-- Change 1
-- Change 2
-- Change 3 - <b><font color="#11e9a1">Special Change</font></b>
-
-# Balance Update Details [2026-01-01]
-- Change 1
-- Change 2
-- Change 3 - <b><font color="#11e9a1">Special Change</font></b>
-
-# Event [2026-01-01]
-- Change 1
-- Change 2
-- Change 3 - <b><font color="#171cb0">Special Change</font></b>
-
-# Patch [2026-01-01]
-- Change 1
-- Change 2
-- Change 3 - <b><font color="#000000">Special Change</font></b>
+# Patch [2026-12-28]
+- Fixed logo path and server list loading on GitHub Pages.
+- Added static <code>./getServers.json</code> fallback for instant menu loading.
+- Developer / Admin mode enabled on the game server.
