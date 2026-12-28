@@ -17,7 +17,7 @@ module.exports = {
     enable_dev_eval: true,
 
     // How often to send entity/camera updates, in ticks. 1 = every tick.
-    broadcast_divisor: 1,
+    broadcast_divisor: 2,
 
     // Whether still, inert bodies (walls etc.) can skip per-tick work.
     entity_sleep: true,
@@ -30,18 +30,10 @@ module.exports = {
     verbose_logs: false,
 
     // How often to update the list of the entities that players can see. Has effects of when entities are activated.
-    visible_list_interval: 150,
+    visible_list_interval: 250,
 
-    // Compress websocket messages, saves a lot of bandwidth on big packets.
-    // Replace the object with "false" to disable.
-    per_message_deflate: {
-        threshold: 1024, // Don't bother compressing messages smaller than this.
-        concurrencyLimit: 10, // How many messages can be compressed at once.
-        zlibDeflateOptions: {
-            level: 1, // 1 (fast) - 9 (small). Fastest compression for low latency.
-            memLevel: 8 // 1-9. Higher uses more memory per player for slightly smaller packets.
-        }
-    },
+    // Disable per-message deflate to save CPU on free-tier hosting (much lower lag).
+    per_message_deflate: false,
 
     // Hard cap for camera FOV sent to clients.
     max_fov: 25000,
@@ -93,7 +85,7 @@ module.exports = {
 
             properties: {
                 allow_server_travel: true,
-                bot_cap: 20,
+                bot_cap: 8,
                 daily_tank: {
                     tank: "desmos",
                     tier: 3,
