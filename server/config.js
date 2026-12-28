@@ -4,17 +4,17 @@ module.exports = {
     host: "localhost:8080",
 
     // Access-Control-Allow-Origin, allows any server/client to access data from the web server.
-    allow_ACAO: false,
+    allow_ACAO: true,
 
 
     /** SERVER **/
     // Toggle the default developer token that gets printed for you in the server log.
     // Only enable this in a trusted, non-production environment.
-    default_dev_token: false,
+    default_dev_token: true,
 
     // Allow the "$dev eval" chat command to run arbitrary JavaScript on this game server.
     // Only enable this in a trusted, non-production environment.
-    enable_dev_eval: false,
+    enable_dev_eval: true,
 
     // How often to send entity/camera updates, in ticks. 1 = every tick.
     broadcast_divisor: 1,
@@ -30,7 +30,7 @@ module.exports = {
     verbose_logs: false,
 
     // How often to update the list of the entities that players can see. Has effects of when entities are activated.
-    visible_list_interval: 250,
+    visible_list_interval: 150,
 
     // Compress websocket messages, saves a lot of bandwidth on big packets.
     // Replace the object with "false" to disable.
@@ -38,7 +38,7 @@ module.exports = {
         threshold: 1024, // Don't bother compressing messages smaller than this.
         concurrencyLimit: 10, // How many messages can be compressed at once.
         zlibDeflateOptions: {
-            level: 3, // 1 (fast) - 9 (small). 3 is plenty for game traffic.
+            level: 1, // 1 (fast) - 9 (small). Fastest compression for low latency.
             memLevel: 8 // 1-9. Higher uses more memory per player for slightly smaller packets.
         }
     },
